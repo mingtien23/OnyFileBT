@@ -1,0 +1,174 @@
+/* reset css */
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Oswald", sans-serif;
+  font-size: 16px;
+}
+
+header {
+  padding: 30px 0;
+  border-bottom: 1px solid #ffffff59;
+  position: absolute;
+  width: 100%;
+}
+
+.header__content {
+  /* margin-top: 0;
+  margin-right: auto;
+  margin-bottom: 0;
+  margin-left: auto; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu ul {
+  list-style: none;
+}
+
+.menu ul li {
+  display: inline;
+  margin-left: 30px;
+}
+
+.menu ul li:hover a {
+  color: red;
+}
+
+.menu ul li a {
+  text-decoration: none;
+  font-size: 18px;
+  color: white;
+  transition: all 0.5s;
+  text-transform: uppercase;
+}
+
+.menu ul li.active a {
+  color: red;
+}
+
+.brand a {
+  text-decoration: none;
+}
+
+.brand i,
+.brand span {
+  font-size: 30px;
+  color: white;
+  font-weight: bold;
+}
+
+#carousel {
+  background-image: url("./../images/home_slider.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 700px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carousel__content {
+  text-align: center;
+  color: white;
+}
+
+.carousel__content p {
+  font-size: 20px;
+}
+.carousel__content h1 {
+  font-size: 70px;
+}
+.carousel__content button {
+  border: 1px solid #e62b4a;
+  background-color: #e62b4a;
+  color: white;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.5s;
+  margin: 20px 0;
+}
+.carousel__content button:hover {
+  background-color: #af2239;
+}
+
+.carousel__content div {
+}
+
+/* service */
+#service {
+  background-color: black;
+  padding: 100px 0;
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.service__content {
+}
+
+.title {
+  text-align: center;
+}
+
+.title p:first-child {
+  color: red;
+  font-size: 14px;
+}
+.title h1 {
+  font-size: 50px;
+  font-weight: 400;
+  color: white;
+}
+.title p:last-child {
+  color: gray;
+  font-size: 18px;
+}
+
+.service__slider-content {
+  display: flex;
+}
+
+.service__slider-item {
+  background-color: white;
+  width: 200px;
+  height: 200px;
+  margin: 10px;
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  color: gray;
+  position: relative;
+}
+
+.service__slider-item:hover::after {
+  height: 100%;
+}
+
+.service__slider-item::after {
+  content: "";
+  width: 5px;
+  height: 0%;
+  background-color: red;
+  position: absolute;
+  top: 0;
+  right: 0;
+  transition: all 0.5s;
+  /* bottom: 0;
+  left: 0; */
+}
+
+.service__slider-item i {
+  font-size: 3rem;
+}
+.service__slider-item p {
+}
